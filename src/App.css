@@ -1,0 +1,10 @@
+/* Optional: adjust main content spacing for fixed header */
+main {
+  margin-top: 70px; /* same as header height */
+}
+
+/* Sidebar links hover effect */
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+}
